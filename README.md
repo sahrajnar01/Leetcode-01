@@ -28,4 +28,5 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [0176-second-highest-salary](https://github.com/sahrajnar01/Leetcode-01/tree/master/0176-second-highest-salary) |
+| [0177-nth-highest-salary](https://github.com/sahrajnar01/Leetcode-01/tree/master/0177-nth-highest-salary) |
 <!---LeetCode Topics End-->
