@@ -24,4 +24,8 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/sahrajnar01/Leetcode-01/tree/master/1992-find-all-groups-of-farmland) |
+## Database
+|  |
+| ------- |
+| [0176-second-highest-salary](https://github.com/sahrajnar01/Leetcode-01/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
