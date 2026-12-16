@@ -9,6 +9,7 @@ Daily Coding, Happy Coding 😊🙏
 | [0001-two-sum](https://github.com/sahrajnar01/Leetcode-01/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sahrajnar01/Leetcode-01/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/sahrajnar01/Leetcode-01/tree/master/0485-max-consecutive-ones) |
 | [1992-find-all-groups-of-farmland](https://github.com/sahrajnar01/Leetcode-01/tree/master/1992-find-all-groups-of-farmland) |
@@ -16,6 +17,7 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sahrajnar01/Leetcode-01/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -38,10 +40,23 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/sahrajnar01/Leetcode-01/tree/master/0283-move-zeroes) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
