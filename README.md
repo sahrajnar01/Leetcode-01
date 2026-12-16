@@ -8,6 +8,7 @@ Daily Coding, Happy Coding 😊🙏
 | ------- |
 | [0001-two-sum](https://github.com/sahrajnar01/Leetcode-01/tree/master/0001-two-sum) |
 | [0189-rotate-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/sahrajnar01/Leetcode-01/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/sahrajnar01/Leetcode-01/tree/master/0485-max-consecutive-ones) |
 | [1992-find-all-groups-of-farmland](https://github.com/sahrajnar01/Leetcode-01/tree/master/1992-find-all-groups-of-farmland) |
 ## Hash Table
@@ -40,4 +41,5 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/sahrajnar01/Leetcode-01/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
