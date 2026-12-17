@@ -14,6 +14,7 @@ Daily Coding, Happy Coding 😊🙏
 | [0485-max-consecutive-ones](https://github.com/sahrajnar01/Leetcode-01/tree/master/0485-max-consecutive-ones) |
 | [1992-find-all-groups-of-farmland](https://github.com/sahrajnar01/Leetcode-01/tree/master/1992-find-all-groups-of-farmland) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -64,4 +65,8 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
