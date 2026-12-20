@@ -14,6 +14,7 @@ Daily Coding, Happy Coding 😊🙏
 | [0485-max-consecutive-ones](https://github.com/sahrajnar01/Leetcode-01/tree/master/0485-max-consecutive-ones) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/sahrajnar01/Leetcode-01/tree/master/1992-find-all-groups-of-farmland) |
+| [2104-sum-of-subarray-ranges](https://github.com/sahrajnar01/Leetcode-01/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sahrajnar01/Leetcode-01/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -85,4 +86,12 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/sahrajnar01/Leetcode-01/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/sahrajnar01/Leetcode-01/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
