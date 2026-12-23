@@ -8,6 +8,7 @@ Daily Coding, Happy Coding 😊🙏
 | ------- |
 | [0001-two-sum](https://github.com/sahrajnar01/Leetcode-01/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0169-majority-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sahrajnar01/Leetcode-01/tree/master/0283-move-zeroes) |
@@ -22,6 +23,7 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sahrajnar01/Leetcode-01/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
 | [2262-total-appeal-of-a-string](https://github.com/sahrajnar01/Leetcode-01/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sahrajnar01/Leetcode-01/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -66,6 +68,7 @@ Daily Coding, Happy Coding 😊🙏
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sahrajnar01/Leetcode-01/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
@@ -109,5 +112,14 @@ Daily Coding, Happy Coding 😊🙏
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/0169-majority-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sahrajnar01/Leetcode-01/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
