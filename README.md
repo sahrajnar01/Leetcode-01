@@ -50,6 +50,7 @@ Daily Coding, Happy Coding 😊🙏
 | ------- |
 | [0189-rotate-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/sahrajnar01/Leetcode-01/tree/master/0319-bulb-switcher) |
 ## Two Pointers
 |  |
 | ------- |
@@ -122,4 +123,8 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/0169-majority-element) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sahrajnar01/Leetcode-01/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
