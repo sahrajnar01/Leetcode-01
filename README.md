@@ -30,10 +30,12 @@ Daily Coding, Happy Coding 😊🙏
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sahrajnar01/Leetcode-01/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/sahrajnar01/Leetcode-01/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sahrajnar01/Leetcode-01/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/sahrajnar01/Leetcode-01/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
@@ -51,6 +53,7 @@ Daily Coding, Happy Coding 😊🙏
 | [0189-rotate-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/sahrajnar01/Leetcode-01/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/sahrajnar01/Leetcode-01/tree/master/0672-bulb-switcher-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -66,6 +69,7 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/sahrajnar01/Leetcode-01/tree/master/0672-bulb-switcher-ii) |
 ## Sorting
 |  |
 | ------- |
