@@ -18,6 +18,7 @@ Daily Coding, Happy Coding 😊🙏
 | [2104-sum-of-subarray-ranges](https://github.com/sahrajnar01/Leetcode-01/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sahrajnar01/Leetcode-01/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/sahrajnar01/Leetcode-01/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
@@ -27,6 +28,7 @@ Daily Coding, Happy Coding 😊🙏
 | [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
 | [2262-total-appeal-of-a-string](https://github.com/sahrajnar01/Leetcode-01/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sahrajnar01/Leetcode-01/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/sahrajnar01/Leetcode-01/tree/master/3842-toggle-light-bulbs) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -76,6 +78,7 @@ Daily Coding, Happy Coding 😊🙏
 | [0169-majority-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sahrajnar01/Leetcode-01/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/sahrajnar01/Leetcode-01/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -131,4 +134,8 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sahrajnar01/Leetcode-01/tree/master/0319-bulb-switcher) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/sahrajnar01/Leetcode-01/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
