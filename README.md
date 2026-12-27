@@ -56,6 +56,7 @@ Daily Coding, Happy Coding 😊🙏
 | [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/sahrajnar01/Leetcode-01/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/sahrajnar01/Leetcode-01/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/sahrajnar01/Leetcode-01/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -105,6 +106,7 @@ Daily Coding, Happy Coding 😊🙏
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sahrajnar01/Leetcode-01/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/sahrajnar01/Leetcode-01/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sahrajnar01/Leetcode-01/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/sahrajnar01/Leetcode-01/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -138,4 +140,5 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/sahrajnar01/Leetcode-01/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/sahrajnar01/Leetcode-01/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
