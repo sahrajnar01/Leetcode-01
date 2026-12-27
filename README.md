@@ -17,6 +17,7 @@ Daily Coding, Happy Coding 😊🙏
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/sahrajnar01/Leetcode-01/tree/master/1992-find-all-groups-of-farmland) |
 | [2104-sum-of-subarray-ranges](https://github.com/sahrajnar01/Leetcode-01/tree/master/2104-sum-of-subarray-ranges) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/sahrajnar01/Leetcode-01/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sahrajnar01/Leetcode-01/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/sahrajnar01/Leetcode-01/tree/master/3842-toggle-light-bulbs) |
@@ -66,6 +67,7 @@ Daily Coding, Happy Coding 😊🙏
 | [0189-rotate-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/sahrajnar01/Leetcode-01/tree/master/0283-move-zeroes) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/sahrajnar01/Leetcode-01/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
 |  |
 | ------- |
@@ -142,6 +144,7 @@ Daily Coding, Happy Coding 😊🙏
 ## Simulation
 |  |
 | ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/sahrajnar01/Leetcode-01/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3842-toggle-light-bulbs](https://github.com/sahrajnar01/Leetcode-01/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/sahrajnar01/Leetcode-01/tree/master/3894-traffic-signal-color) |
 ## Recursion
