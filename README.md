@@ -8,6 +8,7 @@ Daily Coding, Happy Coding 😊🙏
 | ------- |
 | [0001-two-sum](https://github.com/sahrajnar01/Leetcode-01/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0048-rotate-image](https://github.com/sahrajnar01/Leetcode-01/tree/master/0048-rotate-image) |
 | [0118-pascals-triangle](https://github.com/sahrajnar01/Leetcode-01/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/sahrajnar01/Leetcode-01/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/0169-majority-element) |
@@ -47,6 +48,7 @@ Daily Coding, Happy Coding 😊🙏
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/sahrajnar01/Leetcode-01/tree/master/0048-rotate-image) |
 | [1992-find-all-groups-of-farmland](https://github.com/sahrajnar01/Leetcode-01/tree/master/1992-find-all-groups-of-farmland) |
 ## Database
 |  |
@@ -57,6 +59,7 @@ Daily Coding, Happy Coding 😊🙏
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/sahrajnar01/Leetcode-01/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/sahrajnar01/Leetcode-01/tree/master/0319-bulb-switcher) |
