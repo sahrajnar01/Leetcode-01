@@ -9,6 +9,7 @@ Daily Coding, Happy Coding 😊🙏
 | [0001-two-sum](https://github.com/sahrajnar01/Leetcode-01/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0118-pascals-triangle](https://github.com/sahrajnar01/Leetcode-01/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/sahrajnar01/Leetcode-01/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
@@ -90,6 +91,7 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/sahrajnar01/Leetcode-01/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/sahrajnar01/Leetcode-01/tree/master/0119-pascals-triangle-ii) |
 | [0486-predict-the-winner](https://github.com/sahrajnar01/Leetcode-01/tree/master/0486-predict-the-winner) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sahrajnar01/Leetcode-01/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/sahrajnar01/Leetcode-01/tree/master/2262-total-appeal-of-a-string) |
