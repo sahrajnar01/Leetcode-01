@@ -23,6 +23,7 @@ Daily Coding, Happy Coding 😊🙏
 | [2104-sum-of-subarray-ranges](https://github.com/sahrajnar01/Leetcode-01/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sahrajnar01/Leetcode-01/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sahrajnar01/Leetcode-01/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sahrajnar01/Leetcode-01/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/sahrajnar01/Leetcode-01/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -86,6 +87,7 @@ Daily Coding, Happy Coding 😊🙏
 | ------- |
 | [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
 | [0672-bulb-switcher-ii](https://github.com/sahrajnar01/Leetcode-01/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sahrajnar01/Leetcode-01/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Sorting
 |  |
 | ------- |
@@ -102,6 +104,7 @@ Daily Coding, Happy Coding 😊🙏
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sahrajnar01/Leetcode-01/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/sahrajnar01/Leetcode-01/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sahrajnar01/Leetcode-01/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sahrajnar01/Leetcode-01/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Enumeration
 |  |
@@ -175,4 +178,16 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/sahrajnar01/Leetcode-01/tree/master/0486-predict-the-winner) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sahrajnar01/Leetcode-01/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sahrajnar01/Leetcode-01/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sahrajnar01/Leetcode-01/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
