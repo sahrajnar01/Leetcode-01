@@ -7,6 +7,7 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sahrajnar01/Leetcode-01/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/sahrajnar01/Leetcode-01/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0048-rotate-image](https://github.com/sahrajnar01/Leetcode-01/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/sahrajnar01/Leetcode-01/tree/master/0073-set-matrix-zeroes) |
@@ -75,6 +76,7 @@ Daily Coding, Happy Coding 😊🙏
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sahrajnar01/Leetcode-01/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/sahrajnar01/Leetcode-01/tree/master/0283-move-zeroes) |
@@ -93,6 +95,7 @@ Daily Coding, Happy Coding 😊🙏
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sahrajnar01/Leetcode-01/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sahrajnar01/Leetcode-01/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
