@@ -20,6 +20,7 @@ Daily Coding, Happy Coding 😊🙏
 | [0486-predict-the-winner](https://github.com/sahrajnar01/Leetcode-01/tree/master/0486-predict-the-winner) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/sahrajnar01/Leetcode-01/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/sahrajnar01/Leetcode-01/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sahrajnar01/Leetcode-01/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sahrajnar01/Leetcode-01/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -35,6 +36,7 @@ Daily Coding, Happy Coding 😊🙏
 | [0073-set-matrix-zeroes](https://github.com/sahrajnar01/Leetcode-01/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/sahrajnar01/Leetcode-01/tree/master/0268-missing-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/sahrajnar01/Leetcode-01/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sahrajnar01/Leetcode-01/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/sahrajnar01/Leetcode-01/tree/master/3842-toggle-light-bulbs) |
@@ -123,6 +125,7 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sahrajnar01/Leetcode-01/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/sahrajnar01/Leetcode-01/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sahrajnar01/Leetcode-01/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -143,6 +146,7 @@ Daily Coding, Happy Coding 😊🙏
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sahrajnar01/Leetcode-01/tree/master/0169-majority-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sahrajnar01/Leetcode-01/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sahrajnar01/Leetcode-01/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
