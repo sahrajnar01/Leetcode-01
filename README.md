@@ -191,6 +191,7 @@ Daily Coding, Happy Coding 😊🙏
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/sahrajnar01/Leetcode-01/tree/master/1791-find-center-of-star-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sahrajnar01/Leetcode-01/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
